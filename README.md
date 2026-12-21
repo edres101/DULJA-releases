@@ -9,7 +9,7 @@ Pick your computer and click to download. These links always give you the newest
 | **Windows** (10 and 11) | ⬇️ **[Download Glide for Windows](https://github.com/edres101/glide-releases/releases/latest/download/glide-windows-x64.exe)** |
 | **Mac with Apple chip** (M1, M2, M3, M4 and newer) | ⬇️ **[Download Glide for Mac (Apple chip)](https://github.com/edres101/glide-releases/releases/latest/download/glide-macos-arm64)** |
 | **Mac with Intel chip** (older Macs) | ⬇️ **[Download Glide for Mac (Intel)](https://github.com/edres101/glide-releases/releases/latest/download/glide-macos-x64)** |
-| **Linux** (64-bit) | ⬇️ **[Download Glide for Linux](https://github.com/edres101/glide-releases/releases/latest/download/glide-linux-x64)** |
+| **Linux** (64-bit: Ubuntu 24.04+, Debian 13+, Fedora 40+) | ⬇️ **[Download Glide for Linux](https://github.com/edres101/glide-releases/releases/latest/download/glide-linux-x64)** |
 
 Not sure which Mac you have? Click the Apple menu  → **About This Mac**. If it says **Chip: Apple M…**, use *Apple chip*. If it says **Processor: Intel**, use *Intel*.
 
