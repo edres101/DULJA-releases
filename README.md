@@ -2,7 +2,7 @@
 
 **Talk to your computer and it does the work.** DULJA opens apps, folders and websites, clicks and types for you, and writes Word, Excel and PowerPoint files.
 
-DULJA is an AI voice agent for Windows, Mac and Linux (Mac and Linux are beta), in English and Arabic. See what it can do at **[dulja.aldailami.com](https://dulja.aldailami.com/)** ([بالعربية](https://dulja.aldailami.com/ar/)).
+DULJA is an AI voice agent for Windows, Mac and Linux, in English and Arabic. See what it can do at **[dulja.aldailami.com](https://dulja.aldailami.com/)** ([بالعربية](https://dulja.aldailami.com/ar/)).
 
 Pick your computer and click to download. These links always give you the newest version.
 
